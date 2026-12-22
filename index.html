@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STUDIO 48</title>
-<meta name="claude:search" content="동네 가게용 소개 홈페이지 제작 스튜디오의 흑백 랜딩 페이지. 첫 화면에서 STUDIO 48 홈페이지가 켜진 3D 노트북과 휴대폰이 열리고, 화면 속 홈페이지가 섹션마다 스크롤되며, 드래그로 돌려 볼 수 있습니다. 아래로 서비스, 예시 시안, 가격표, 진행 과정, FAQ, 상담 문의 폼이 이어집니다.">
+<meta name="claude:search" content="동네 가게용 소개 홈페이지 제작 스튜디오의 흑백 랜딩 페이지. 첫 화면에서 STUDIO 48 홈페이지가 켜진 3D 노트북과 휴대폰이 열리고, 화면 속 홈페이지가 섹션마다 스크롤되며, 드래그로 돌려 볼 수 있습니다. 아래로 서비스, 예시 시안, 가격표, 진행 과정, FAQ, 이메일 상담 안내가 이어집니다.">
 <meta name="description" content="자료를 받고 48시간. 동네 가게를 위한 소개 홈페이지 제작 스튜디오.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b0b0b">
@@ -195,15 +195,10 @@ details p{color:var(--soft);padding:0 0 24px;max-width:42em}
 .contact .btn.solid{background:#f4f4f2;color:#0b0b0b}
 .contact .btn.solid:hover{background:transparent;color:#f4f4f2}
 .contact .send{min-height:56px;padding:0 30px;font-size:16px}
-.contact .send[disabled]{opacity:.5;cursor:progress}
-.tpl .req{color:#f4f4f2}
-.tpl .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.tpl .agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#9d9d9a;line-height:1.6;cursor:pointer}
-.tpl .agree input{width:18px;height:18px;margin:3px 0 0;flex:none;accent-color:#f4f4f2}
-.tpl .status{min-height:1.4em;font-size:15px;color:#cfcfcc;margin-top:-4px}
-.tpl .status.err{color:#ff9f8f}
-.tpl .alt{font-size:13px;color:#6e6e6c}.tpl .alt b{color:#9d9d9a;font-weight:500}
-.fields [aria-invalid=true]{border-color:#ff9f8f}
+.mailrow{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;border-top:1px solid #2a2a2a;border-bottom:1px solid #2a2a2a;padding:16px 0}
+.tpl .addr{font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#f4f4f2;word-break:break-all}
+.mailrow .btn{min-height:42px;padding:0 18px;font-size:14px}
+.tpl .status{min-height:1.4em;font-size:14px;color:#cfcfcc;margin-top:-6px}
 footer{background:#0b0b0b;color:#6e6e6e;font-size:13px;border-top:1px solid #222}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:32px max(5vw,20px)}
 footer .mark{color:#f4f4f2;font-size:20px}
@@ -350,7 +345,7 @@ footer .mark{color:#f4f4f2;font-size:20px}
       <p>제작 시간은 사진과 정보를 모두 받은 때부터 계산합니다. 사장님이 하실 일은 자료 보내 주기와 시안 확인하기 두 가지입니다.</p>
     </div>
     <ol class="steps">
-      <li><span class="d">01</span><h3>상담</h3><p>문의를 남겨 주시면 연락드려 업종, 손님층, 원하는 분위기를 여쭙습니다.</p></li>
+      <li><span class="d">01</span><h3>상담</h3><p>메일로 문의를 주시면 업종, 손님층, 원하는 분위기를 여쭙습니다.</p></li>
       <li><span class="d">02</span><h3>자료 받기</h3><p>사진, 메뉴, 영업 정보를 받고 선금 50%를 확인합니다.</p></li>
       <li><span class="d">03 · 0–48h</span><h3>제작과 시안</h3><p>페이지를 만들어 휴대폰으로 시안 링크를 보내 드리고, 의견대로 다듬습니다.</p></li>
       <li><span class="d">04 · 48h</span><h3>오픈</h3><p>잔금 50%를 받은 뒤 도메인 연결과 사용법 안내까지 마무리해 넘겨 드립니다.</p></li>
@@ -360,7 +355,7 @@ footer .mark{color:#f4f4f2;font-size:20px}
 
 <section class="band" id="faq">
   <div class="wrap two">
-    <div><h2>자주 묻는 질문</h2><p style="margin-top:18px;color:var(--soft)">더 궁금한 점은 아래 문의 폼으로 남겨 주세요.</p></div>
+    <div><h2>자주 묻는 질문</h2><p style="margin-top:18px;color:var(--soft)">더 궁금한 점은 메일로 물어봐 주세요.</p></div>
     <div>
       <details><summary>네이버 플레이스가 있는데 홈페이지도 필요한가요?</summary><p>플레이스는 지도 검색에 강하고, 홈페이지는 가게를 원하는 방식으로 보여 주는 공간입니다. 플레이스에 홈페이지 주소를 넣어 두면 손님이 가게를 더 믿고 연락합니다.</p></details>
       <details><summary>도메인과 서버는 누구 명의인가요?</summary><p>도메인과 호스팅 모두 사장님 명의 계정으로 만들어 넘겨 드립니다. 호스팅은 무료 서비스를 사용해 매달 나가는 비용이 없고, 도메인만 1년에 한 번 갱신하시면 됩니다. 갱신 방법도 함께 안내해 드립니다.</p></details>
@@ -375,25 +370,25 @@ footer .mark{color:#f4f4f2;font-size:20px}
 <section class="band contact" id="contact">
   <div class="wrap two">
     <div>
-      <h2>문의를 남겨 주시면<br>하루 안에 답변드립니다</h2>
-      <p class="lead">전화 통화 없이 상담부터 견적, 시안 확인까지 진행합니다. 주말에도 상담하니, 문의 폼에 편하게 남겨 주세요.</p>
+      <h2>메일로 문의해 주시면<br>하루 안에 답변드립니다</h2>
+      <p class="lead">전화 통화 없이 상담부터 견적, 시안 확인까지 메일로 진행합니다. 주말에도 상담하니, 편하게 메일 보내 주세요.</p>
       <dl class="ways">
         <div><dt>답변 시간</dt><dd>매일 10:00–21:00 (주말 포함)</dd></div>
-        <div><dt>답변 방법</dt><dd>남겨 주신 연락처로</dd></div>
+        <div><dt>답변 방법</dt><dd>메일 답장</dd></div>
         <div><dt>상담·견적</dt><dd>무료</dd></div>
       </dl>
     </div>
-    <form class="tpl" id="inquiry" novalidate>
-      <h3>상담 문의하기</h3>
-      <p>아래 칸을 채우고 <b>문의 보내기</b>를 눌러 주세요. <span class="req">*</span> 표시는 꼭 적어 주셔야 하는 칸입니다.</p>
+    <div class="tpl">
+      <h3>이메일로 문의하기</h3>
+      <p>아래 칸을 채운 뒤 내용을 복사해서 이 주소로 메일 보내 주세요. 입력한 내용은 어디에도 저장되지 않습니다.</p>
+      <div class="mailrow"><span class="addr">jmkmk0329@naver.com</span><button class="btn" type="button" id="mail-copy">주소 복사</button></div>
       <div class="fields">
-        <div><label for="q-name">가게 이름 <span class="req">*</span></label><input id="q-name" name="가게 이름" required placeholder="예) 모퉁이 커피" autocomplete="organization"></div>
-        <div><label for="q-contact">연락처 <span class="req">*</span></label><input id="q-contact" name="연락처" required placeholder="휴대폰 번호 또는 이메일"></div>
-        <div><label for="q-type">업종</label><select id="q-type" name="업종"><option value="">선택해 주세요</option><option>카페·식당</option><option>미용·뷰티</option><option>학원·교습</option><option>병원·약국</option><option>출장 서비스</option><option>공방·클래스</option><option>기타</option></select></div>
-        <div><label for="q-area">지역</label><input id="q-area" name="지역" placeholder="예) 마포구 망원동"></div>
-        <div class="full"><label for="q-ref">참고하고 싶은 사이트</label><input id="q-ref" name="참고하고 싶은 사이트" placeholder="없으면 비워 두세요"></div>
-        <div class="full"><label for="q-intro">가게 소개</label><textarea id="q-intro" name="가게 소개" rows="3" placeholder="예) 망원동 골목에서 7년째 직접 로스팅하는 작은 카페예요. 디저트도 매일 직접 굽습니다."></textarea></div>
-        <div class="full"><label for="q-msg">원하는 내용 <span class="req">*</span></label><textarea id="q-msg" name="원하는 내용" required rows="3" placeholder="예) 메뉴와 가격, 길찾기 버튼이 있으면 좋겠어요."></textarea></div>
+        <div><label for="q-name">가게 이름</label><input id="q-name" placeholder="예) 모퉁이 커피" autocomplete="organization"></div>
+        <div><label for="q-type">업종</label><select id="q-type"><option value="">선택해 주세요</option><option>카페·식당</option><option>미용·뷰티</option><option>학원·교습</option><option>병원·약국</option><option>출장 서비스</option><option>공방·클래스</option><option>기타</option></select></div>
+        <div><label for="q-area">지역</label><input id="q-area" placeholder="예) 마포구 망원동"></div>
+        <div><label for="q-ref">참고하고 싶은 사이트</label><input id="q-ref" placeholder="없으면 비워 두세요"></div>
+        <div class="full"><label for="q-intro">가게 소개</label><textarea id="q-intro" rows="3" placeholder="예) 망원동 골목에서 7년째 직접 로스팅하는 작은 카페예요. 디저트도 매일 직접 굽습니다."></textarea></div>
+        <div class="full"><label for="q-msg">원하는 내용</label><textarea id="q-msg" rows="3" placeholder="예) 메뉴와 가격, 길찾기 버튼이 있으면 좋겠어요."></textarea></div>
       </div>
       <p class="lab">관심 있는 상품</p>
       <div class="chips" role="group" aria-label="관심 있는 상품">
@@ -402,12 +397,11 @@ footer .mark{color:#f4f4f2;font-size:20px}
         <button type="button" data-plan="프리미엄">프리미엄</button>
         <button type="button" data-plan="아직 모르겠어요">아직 모르겠어요</button>
       </div>
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="agree"><input type="checkbox" id="q-agree"> <span>상담 답변을 위해 가게 이름과 연락처를 받는 데 동의합니다. 상담이 끝나면 지웁니다.</span></label>
-      <div class="acts" style="margin-top:0"><button class="btn solid send" type="submit" id="send">문의 보내기 <span class="arr">→</span></button></div>
+      <p class="lab">보낼 내용 미리보기</p>
+      <pre id="tpl-text" aria-live="polite"></pre>
+      <div class="acts" style="margin-top:0"><button class="btn solid send" type="button" id="copy">내용 복사</button></div>
       <p class="status" id="status" role="status" aria-live="polite"></p>
-      <p class="alt">폼이 안 될 때는 메일로 보내 주셔도 됩니다: <b>jmkmk0329@naver.com</b></p>
-    </form>
+    </div>
   </div>
 </section>
 
@@ -417,44 +411,36 @@ footer .mark{color:#f4f4f2;font-size:20px}
 
 <script>
 {
-  // 문의 폼 → 이메일. Web3Forms Access Key(web3forms.com 에서 이메일로 받음)를 넣으면 Web3Forms로 보내고,
-  // 비어 있으면 FormSubmit으로 보냅니다. 어느 쪽이든 15초 안에 답이 없으면 메일 주소 안내로 넘어갑니다.
+  // 이메일 문의: 주소를 바꾸려면 여기와 위 상담 섹션의 주소를 함께 고치면 됩니다.
   const EMAIL = 'jmkmk0329@naver.com';
-  const WEB3FORMS_KEY = '';
-  const form = document.getElementById('inquiry'), status = document.getElementById('status'), sendBtn = document.getElementById('send');
-  const chips = document.querySelectorAll('.chips button');
+  const out = document.getElementById('tpl-text'), chips = document.querySelectorAll('.chips button'), status = document.getElementById('status');
   let plan = '스탠더드';
-  const setPlan = p => { plan = p; for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.plan === plan)); };
-  for (const c of chips) c.addEventListener('click', () => setPlan(c.dataset.plan));
-  for (const a of document.querySelectorAll('.plan [data-plan]')) a.addEventListener('click', () => setPlan(a.dataset.plan));
-  const say = (msg, err) => { status.textContent = msg; status.classList.toggle('err', !!err); };
-  const req = [...form.querySelectorAll('.fields [required]')];
-  for (const el of req) el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
+  const render = () => {
+    const v = id => document.getElementById(id).value.trim();
+    out.textContent = `안녕하세요, 홈페이지 상담 문의드립니다.\n\n가게 이름: ${v('q-name')}\n업종: ${v('q-type')}\n지역: ${v('q-area')}\n가게 소개: ${v('q-intro')}\n관심 상품: ${plan}\n원하는 내용: ${v('q-msg')}\n참고하고 싶은 사이트: ${v('q-ref') || '없음'}`;
+    for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.plan === plan));
+  };
+  for (const c of chips) c.addEventListener('click', () => { plan = c.dataset.plan; render(); });
+  for (const a of document.querySelectorAll('.plan [data-plan]')) a.addEventListener('click', () => { plan = a.dataset.plan; render(); });
+  for (const el of document.querySelectorAll('.fields input,.fields select,.fields textarea')) el.addEventListener('input', render);
+  render();
 
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    if (form._honey.value) return;
-    const missing = req.filter(el => !el.value.trim());
-    for (const el of req) el.setAttribute('aria-invalid', String(missing.includes(el)));
-    if (missing.length) { missing[0].focus(); return say(`${missing.map(el => el.name).join(', ')} 칸을 채워 주세요.`, true); }
-    if (!document.getElementById('q-agree').checked) return say('연락처를 받는 데 동의해 주셔야 문의를 보낼 수 있습니다.', true);
-
-    const data = { _subject: `[STUDIO 48 문의] ${form['가게 이름'].value.trim()}`, _template: 'table', _captcha: 'false', '관심 상품': plan };
-    for (const el of form.querySelectorAll('.fields [name]')) data[el.name] = el.value.trim() || '-';
-    const c = form['연락처'].value.trim(); if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c)) data._replyto = c;
-    sendBtn.disabled = true; say('보내는 중입니다…');
-    try {
-      const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
-      const url = WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : `https://formsubmit.co/ajax/${EMAIL}`;
-      const body = WEB3FORMS_KEY ? { access_key: WEB3FORMS_KEY, subject: data._subject, from_name: 'STUDIO 48 홈페이지', ...(data._replyto ? { replyto: data._replyto } : {}), ...Object.fromEntries(Object.entries(data).filter(([k]) => !k.startsWith('_'))) } : data;
-      const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body), signal: ctl.signal }).finally(() => clearTimeout(t));
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || r.status);
-      form.reset(); setPlan('스탠더드'); for (const el of req) el.removeAttribute('aria-invalid');
-      say('문의가 접수되었습니다. 하루 안에 남겨 주신 연락처로 답변드리겠습니다.');
-    } catch {
-      say('보내지 못했습니다. 잠시 후 다시 눌러 주시거나 아래 메일 주소로 보내 주세요.', true);
-    } finally { sendBtn.disabled = false; }
+  // 복사: 클립보드 API가 막힌 환경(앱 내 브라우저 등)에서는 예전 방식으로 한 번 더 시도
+  const copyText = async text => {
+    try { await navigator.clipboard.writeText(text); return true; } catch {}
+    const t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0';
+    document.body.append(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch {}
+    t.remove(); return ok;
+  };
+  let timer;
+  const say = msg => { status.textContent = msg; clearTimeout(timer); timer = setTimeout(() => { status.textContent = ''; }, 4000); };
+  document.getElementById('copy').addEventListener('click', async () => {
+    say(await copyText(out.textContent) ? '내용을 복사했습니다. 메일에 붙여 넣어 위 주소로 보내 주세요.' : '미리보기를 길게 눌러 복사해 주세요.');
+  });
+  document.getElementById('mail-copy').addEventListener('click', async () => {
+    say(await copyText(EMAIL) ? '주소를 복사했습니다.' : '주소를 길게 눌러 복사해 주세요.');
   });
 
   // 상담 영역에서는 떠 있는 문의 버튼을 숨겨 입력 칸을 가리지 않게
@@ -496,11 +482,11 @@ footer .mark{color:#f4f4f2;font-size:20px}
     ['스탠더드', '19', '메뉴와 가게 이야기를 제대로 보여 주고 싶은 가게', ['예약·카톡·스토어 버튼 연결', '소개 문구 작성', '메뉴·가격표 정리', '제작 48시간'], '가장 많이 선택'],
     ['프리미엄', '29', '가게를 더 자세히 보여 주고 싶은 가게', ['스탠더드 구성 모두 포함', '인스타그램 프로필용 링크 페이지', '우선 상담·우선 제작', '제작 48시간'], '']];
   const ADDON = [['도메인 (연간, 실비)', '약 2만 원']];
-  const STEPS = [['01', '상담', '문의를 남겨 주시면 연락드려 업종, 손님층, 원하는 분위기를 여쭙습니다.'], ['02', '자료 받기', '사진, 메뉴, 영업 정보를 받고 선금 50%를 확인합니다.'], ['03 · 0–48h', '제작과 시안', '페이지를 만들어 휴대폰으로 시안 링크를 보내 드리고, 의견대로 다듬습니다.'], ['04 · 48h', '오픈', '잔금 50%를 받은 뒤 도메인 연결과 사용법 안내까지 마무리해 넘겨 드립니다.']];
+  const STEPS = [['01', '상담', '메일로 문의를 주시면 업종, 손님층, 원하는 분위기를 여쭙습니다.'], ['02', '자료 받기', '사진, 메뉴, 영업 정보를 받고 선금 50%를 확인합니다.'], ['03 · 0–48h', '제작과 시안', '페이지를 만들어 휴대폰으로 시안 링크를 보내 드리고, 의견대로 다듬습니다.'], ['04 · 48h', '오픈', '잔금 50%를 받은 뒤 도메인 연결과 사용법 안내까지 마무리해 넘겨 드립니다.']];
   const FAQ = ['네이버 플레이스가 있는데 홈페이지도 필요한가요?', '도메인과 서버는 누구 명의인가요?', '사진이 없어도 되나요?', '오픈 후에도 수정해 주시나요?', '쇼핑몰이나 예약 시스템도 만들어 주나요?', '결제는 어떻게 하나요?'];
   const A0 = '플레이스는 지도 검색에 강하고, 홈페이지는 가게를 원하는 방식으로 보여 주는 공간입니다. 플레이스에 홈페이지 주소를 넣어 두면 손님이 가게를 더 믿고 연락합니다.';
-  const CLEAD = '전화 통화 없이 상담부터 견적, 시안 확인까지 진행합니다. 주말에도 상담하니, 문의 폼에 편하게 남겨 주세요.';
-  const WAYS = [['답변 시간', '매일 10:00–21:00 (주말 포함)'], ['답변 방법', '남겨 주신 연락처로'], ['상담·견적', '무료']];
+  const CLEAD = '전화 통화 없이 상담부터 견적, 시안 확인까지 메일로 진행합니다. 주말에도 상담하니, 편하게 메일 보내 주세요.';
+  const WAYS = [['답변 시간', '매일 10:00–21:00 (주말 포함)'], ['답변 방법', '메일 답장'], ['상담·견적', '무료']];
   const MENU = ['서비스', '예시 시안', '가격', '진행 과정', 'FAQ'];
 
   const rr = (x, y, w, h, r) => { const p = new Path2D(); p.roundRect ? p.roundRect(x, y, w, h, r) : p.rect(x, y, w, h); return p; };
@@ -610,7 +596,7 @@ footer .mark{color:#f4f4f2;font-size:20px}
     sec('#fff', () => {
       y += S.gap;
       const rx = m ? P : P + CW * .4, rw = m ? CW : CW * .6;
-      T('자주 묻는 질문', P, y, S.h2, 700, INK, GOT, 'left', -1); T('더 궁금한 점은 아래 문의 폼으로 남겨 주세요.', P, y + S.h2 * 1.25 + 10, S.b, 400, SOFT);
+      T('자주 묻는 질문', P, y, S.h2, 700, INK, GOT, 'left', -1); T('더 궁금한 점은 메일로 물어봐 주세요.', P, y + S.h2 * 1.25 + 10, S.b, 400, SOFT);
       let ty = m ? y + S.h2 * 1.25 + 44 : y;
       FAQ.forEach((q, i) => {
         hr(rx, ty, rw); g.fillStyle = INK; g.fillRect(rx + rw - 14, ty + 22, 12, 1); g.fillRect(rx + rw - 8.5, ty + 16.5, 1, 12);
@@ -621,21 +607,22 @@ footer .mark{color:#f4f4f2;font-size:20px}
 
     sec('#0b0b0b', () => {
       y += S.gap; const top = y, lw = m ? CW : CW * .42;
-      ['문의를 남겨 주시면', '하루 안에 답변드립니다'].forEach((l, i) => T(l, P, y + i * S.h2 * 1.25, S.h2, 700, '#f4f4f2', GOT, 'left', -1));
+      ['메일로 문의해 주시면', '하루 안에 답변드립니다'].forEach((l, i) => T(l, P, y + i * S.h2 * 1.25, S.h2, 700, '#f4f4f2', GOT, 'left', -1));
       y = para(CLEAD, P, y + 2 * S.h2 * 1.25 + 14, lw, S.b + .5, 400, '#9d9d9a') + 22;
       y += 8;
       WAYS.forEach(([a, b]) => { hr(P, y, lw, '#2a2a2a'); T(a, P, y + 12, 12, 400, '#9d9d9a'); T(b, P + lw, y + 12, 12, 400, '#f4f4f2', GOT, 'right'); y += 38; }); hr(P, y, lw, '#2a2a2a');
       const fx = m ? P : P + CW * .5, fw = m ? CW : CW * .5, ix = fx + 20, iw = fw - 40, f0 = m ? y + 32 : top; let fy = f0 + 22;
-      T('상담 문의하기', ix, fy, S.h3, 700, '#f4f4f2'); fy += 30;
-      fy = para('아래 칸을 채우고 문의 보내기를 눌러 주세요. * 표시는 꼭 적어 주셔야 하는 칸입니다.', ix, fy, iw, S.s + 1, 400, '#9d9d9a', 1.6) + 14;
-      const cols = m ? 1 : 2, cw = (iw - (cols - 1) * 12) / cols, fl = ['가게 이름 *', '연락처 *', '업종', '지역'];
+      T('이메일로 문의하기', ix, fy, S.h3, 700, '#f4f4f2'); fy += 30;
+      fy = para('아래 칸을 채운 뒤 내용을 복사해서 이 주소로 메일 보내 주세요. 입력한 내용은 어디에도 저장되지 않습니다.', ix, fy, iw, S.s + 1, 400, '#9d9d9a', 1.6) + 14;
+      hr(ix, fy, iw, '#2a2a2a'); T('jmkmk0329@naver.com', ix, fy + 16, m ? 14 : 17, 500, '#f4f4f2'); if (!m) btn(ix + iw - 80, fy + 10, 80, 30, '주소 복사', 11, null, '#f4f4f2', '#f4f4f2'); fy += 52; hr(ix, fy, iw, '#2a2a2a'); fy += 18;
+      const cols = m ? 1 : 2, cw = (iw - (cols - 1) * 12) / cols, fl = ['가게 이름', '업종', '지역', '참고하고 싶은 사이트'];
       fl.forEach((f, i) => { const cx = ix + (i % cols) * (cw + 12), cy = fy + Math.floor(i / cols) * 58; T(f, cx, cy, 10.5, 400, '#9d9d9a'); box(cx, cy + 17, cw, 32, null, '#3a3a3a'); });
       fy += Math.ceil(fl.length / cols) * 58;
       T('가게 소개', ix, fy, 10.5, 400, '#9d9d9a'); box(ix, fy + 17, iw, 56, null, '#3a3a3a'); fy += 86;
-      T('원하는 내용 *', ix, fy, 10.5, 400, '#9d9d9a'); box(ix, fy + 17, iw, 56, null, '#3a3a3a'); fy += 86;
+      T('원하는 내용', ix, fy, 10.5, 400, '#9d9d9a'); box(ix, fy + 17, iw, 56, null, '#3a3a3a'); fy += 86;
       let cx = ix;
       ['스타터', '스탠더드', '프리미엄', '아직 모르겠어요'].forEach((c, i) => { const w = tw(c, 11) + 22; if (cx > ix && cx + w > ix + iw) { cx = ix; fy += 36; } btn(cx, fy, w, 28, c, 11, i === 1 ? '#f4f4f2' : null, i === 1 ? INK : '#cfcfcc', i === 1 ? null : '#3a3a3a'); cx += w + 6; });
-      fy += 44; btn(ix, fy, 130, 38, '문의 보내기  →', 12, '#f4f4f2', INK); fy += 60;
+      fy += 44; btn(ix, fy, 110, 38, '내용 복사', 12, '#f4f4f2', INK); fy += 60;
       box(fx, f0, fw, fy - f0, null, '#2a2a2a');
       y = Math.max(y, fy) + S.gap;
     });
